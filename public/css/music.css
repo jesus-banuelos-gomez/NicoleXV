@@ -1,0 +1,103 @@
+/* Ícono de música */
+.music-icon {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 55px;
+  height: 55px;
+  background: linear-gradient(
+    135deg,
+    rgba(244, 210, 122, 0.9),
+    rgba(245, 196, 211, 0.85)
+  );
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  cursor: pointer;
+  box-shadow:
+    0 6px 14px rgba(0,0,0,0.45),
+    0 0 14px rgba(244,210,122,0.6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  z-index: 200;
+}
+
+.music-icon:hover {
+  transform: scale(1.06);
+  box-shadow:
+    0 8px 18px rgba(0,0,0,0.55),
+    0 0 18px rgba(244,210,122,0.85);
+}
+
+/* Imagen del icono */
+.music-icon img {
+  width: 70%;
+  height: auto;
+  pointer-events: none;
+}
+
+/* Ocultar el audio */
+#bgMusic {
+  display: none;
+}
+
+
+
+
+
+
+
+.music-message {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  background: rgba(255, 255, 255, 0.35);
+  padding: 6px 12px;
+  border-radius: 10px;
+  color: #5d002e;
+  border: 1px solid rgba(255, 215, 0, 0.7);
+  backdrop-filter: blur(6px);
+  transition: opacity 0.4s ease;
+}
+
+.music-message.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+
+
+
+
+
+
+/* Contenedor que junta icono + mensaje */
+.music-player-wrapper {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  z-index: 300;
+}
+
+/* Mensaje junto al botón */
+.music-message {
+  margin-top: 90px;
+  font-size: 0.9rem;
+  background: rgba(255, 255, 255, 0.35);
+  padding: 6px 12px;
+  border-radius: 10px;
+  color: #5d002e;
+  border: 1px solid rgba(255, 215, 0, 0.7);
+  backdrop-filter: blur(6px);
+  transition: opacity 0.4s ease;
+  max-width: 180px;
+  text-align: right;
+}
+
+.music-message.hidden {
+  opacity: 0;
+  pointer-events: none;
+}

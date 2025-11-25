@@ -1,0 +1,54 @@
+/* ================================
+   PALETA PRINCIPAL XV JULIA NICOLE
+   Versión Rosa + Tinto Intensificada
+================================== */
+:root {
+  --rosa-claro: #ffe4ef;
+  --rosa: #ffb3ce;
+  --rosa-fuerte: #ff80ab;
+  --tinto: #7a0f2a;
+  --tinto-suave: #b2314d;
+  --dorado: #d9b36c;
+  --dorado-suave: #f3ddb1;
+}
+
+/* ================================
+   FONDO GLOBAL — VERSIÓN ROSA/TINTO
+================================== */
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  /* Fondo con más rosa y tinto */
+  background:
+    radial-gradient(circle at top, var(--rosa-claro) 0%, var(--rosa) 35%, var(--tinto-suave) 80%),
+    linear-gradient(135deg, var(--rosa-fuerte) 0%, var(--tinto-suave) 40%, var(--tinto) 100%);
+
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Capa de glitter (opcional, más suave) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  /* Cuando tengas la imagen glitter la colocamos aquí */
+  /* background-image: url("../Resource/assets/fondo-glitter.jpg"); */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.25; 
+  mix-blend-mode: screen;
+  z-index: -1;
+}

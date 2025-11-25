@@ -1,0 +1,204 @@
+/* SECCIÓN LLUVIA DE SOBRES – versión difuminada para integrarse */
+.lluvia-sobres {
+  position: relative;
+  padding: 4rem 1.5rem;
+  color: #3a0015;
+  overflow: hidden;
+}
+
+/* Fondo más tinto/dorado, suave, sin salto a rosa claro */
+.lluvia-sobres::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(90, 0, 35, 0.55) 0%,             /* tinto suave arriba */
+      rgba(120, 20, 60, 0.50) 20%,          /* transición */
+      rgba(150, 40, 80, 0.45) 40%,          /* centro */
+      rgba(200, 110, 130, 0.40) 60%,        /* se aclara */
+      rgba(240, 200, 210, 0.35) 100%        /* rosa pálido al fondo */
+    ),
+    url("Resource/assets/fondos/fe0439d9813765383a8295f160fa231c.jpg")
+      center/cover no-repeat;
+  opacity: 0.85;
+  z-index: -2;
+}
+
+.lluvia-sobres__overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at center, rgba(255, 220, 80, 0.25), transparent),
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.1),
+      transparent
+    );
+  z-index: -1;
+}
+
+.lluvia-sobres__container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.15);   /* Casi transparente */
+  backdrop-filter: blur(6px);               /* efecto cristal muy sutil */
+  border-radius: 1.9rem;
+  padding: 2.5rem 2rem;
+  border: 1px solid rgba(255, 210, 230, 0.25);
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.18),
+    inset 0 0 25px rgba(255, 210, 230, 0.15);
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.75rem;
+  position: relative;
+}
+
+/* Iconos */
+.lluvia-sobres__sparkle {
+  width: 150px;
+  height: 110px;
+  background: url("Resource/assets/png/manchas/manchaDorada.png")
+    center/contain no-repeat;
+  opacity: 0.8;
+}
+
+.lluvia-sobres__crown {
+  position: absolute;
+  width: 110px;
+  height: 70px;
+  background: url("Resource/assets/png/corona/prueba.png")
+    center/contain no-repeat;
+  filter: drop-shadow(0 0 10px rgba(255, 200, 80, 0.7));
+}
+
+/* Textos */
+.lluvia-sobres__title {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #5b0024;
+}
+
+.lluvia-sobres__title::after {
+  content: "";
+  display: block;
+  margin-top: 0.4rem;
+  width: 70px;
+  height: 2px;
+  background: linear-gradient(90deg, #ffd700, rgba(255, 190, 210, 0.5));
+}
+
+.lluvia-sobres__text,
+.lluvia-sobres__note {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #4c0d26;
+}
+
+/* Decoración */
+.lluvia-sobres__flower {
+  position: absolute;
+  bottom: -20px;
+  right: -10px;
+  width: 150px;
+  height: 150px;
+  background: url("Resource/assets/png/flores/florDorada.png")
+    center/contain no-repeat;
+  opacity: 0.55;
+}
+
+.lluvia-sobres__butterfly {
+  position: absolute;
+  top: -15px;
+  left: -10px;
+  width: 100px;
+  height: 100px;
+  background: url("Resource/assets/png/mariposas/mariposas.png")
+    center/contain no-repeat;
+  opacity: 0.6;
+}
+
+
+
+
+/* Contenedor general */
+.lluvia-sobres__content {
+  text-align: center;
+  margin: 2.5rem auto;
+  padding: 1rem 1rem 2rem;
+  max-width: 420px;
+  position: relative;
+}
+
+/* Marco dorado suave */
+.lluvia-sobres__img-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+  border-radius: 18px;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 215, 140, 0.65),
+    rgba(255, 180, 220, 0.45)
+  );
+  box-shadow:
+    0 6px 18px rgba(0,0,0,0.25),
+    inset 0 0 12px rgba(255,200,230,0.5);
+  max-width: 260px;
+  margin: 0 auto 1rem;
+}
+
+/* Imagen */
+.lluvia-sobres__img {
+  width: 180px;
+  height: auto;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.25));
+}
+
+/* Título */
+.lluvia-sobres__title {
+  margin-top: 0.6rem;
+  font-size: 1.8rem;
+  color: #6d0030;
+  font-family: "Playfair Display", serif;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-shadow: 
+    0 2px 8px rgba(0,0,0,0.25),
+    0 0 6px rgba(255,215,160,0.75);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .lluvia-sobres__container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 2.2rem 1.6rem;
+  }
+
+  .lluvia-sobres__flower {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+
+
+
+
+
+
